@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Malvani Masala", "nameMr": "मालवणी मसाला", "category": "Food", "price": 150, "originalPrice": 200, "emoji": "🌶️", "location": "Malvan", "rating": 4.8 },
+  { "id": 2, "name": "Kokum Syrup", "nameMr": "कोकम सरबत", "category": "Food", "price": 180, "originalPrice": 220, "emoji": "🥤", "location": "Kudal", "rating": 4.6 },
+  { "id": 3, "name": "Cashew Nuts", "nameMr": "काजू", "category": "Food", "price": 450, "originalPrice": 550, "emoji": "🥜", "location": "Vengurla", "rating": 4.9 },
+  { "id": 4, "name": "Traditional Saree", "nameMr": "पारंपरिक साडी", "category": "Fashion", "price": 1200, "originalPrice": 1500, "emoji": "🥻", "location": "Sawantwadi", "rating": 4.7 },
+  { "id": 5, "name": "Fresh Mangoes", "nameMr": "हापूस आंबे", "category": "Fruits", "price": 600, "originalPrice": 750, "emoji": "🥭", "location": "Devgad", "rating": 4.9 },
+  { "id": 6, "name": "Handmade Wooden Craft", "nameMr": "लाकडी हस्तकला", "category": "Home", "price": 350, "originalPrice": 450, "emoji": "🪵", "location": "Sawantwadi", "rating": 4.5 }
+]
