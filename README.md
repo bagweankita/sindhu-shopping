@@ -1,6 +1,24 @@
 # Sindhu Shopping
 
-A bilingual marketplace monorepo with a Next.js frontend and Express/MongoDB backend.
+A full-stack bilingual online shopping marketplace built as an npm monorepo. It includes a responsive Next.js storefront and an Express/MongoDB API for authentication, products, cart, wishlist, orders, and administrator product management.
+
+## Features
+
+- Searchable and filterable bilingual product catalog
+- Customer registration and login using secure HTTP-only cookies
+- Shopping cart and wishlist
+- Order placement and order history
+- Protected administrator product management
+- Product image uploads
+- MongoDB-backed persistent storage
+- Responsive storefront for desktop and mobile
+
+## Tech stack
+
+- Frontend: Next.js 15, React 19, TypeScript, Tailwind CSS
+- Backend: Express 5, TypeScript, MongoDB, Mongoose
+- Authentication: bcrypt password hashing, JSON Web Tokens, HTTP-only cookies
+- Validation and security: Zod, Helmet, CORS
 
 ## Requirements
 
